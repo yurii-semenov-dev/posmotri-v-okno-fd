@@ -128,6 +128,7 @@ ol {
 .content__video-card-description-container {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   width: 196px;
 }
 
@@ -183,6 +184,7 @@ ol {
 }
 
 .content__video-card-title {
+  max-width: 100%;
   padding-bottom: 6px;
   overflow: hidden;
   font-family: Oswald, sans-serif;
